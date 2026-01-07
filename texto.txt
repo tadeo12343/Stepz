@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>STEPZ | Calcetas</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffbe5c;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+    header {
+      padding: 30px 20px;
+    }
+    header img {
+      width: 220px;
+      max-width: 80%;
+    }
+    .contenedor {
+      background: white;
+      margin: 20px;
+      padding: 25px;
+      border-radius: 18px;
+    }
+    h1 {
+      margin-top: 10px;
+    }
+    .frase {
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .producto {
+      margin-top: 20px;
+    }
+    .whatsapp {
+      display: inline-block;
+      margin-top: 20px;
+      background-color: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 30px;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo-stepz.jpg" alt="STEPZ Logo">
+</header>
+
+<div class="contenedor">
+  <h1>Calcetas STEPZ 🧦</h1>
+
+  <p class="frase">🔥 No son solo calcetas, es estilo</p>
+  <p class="frase">👟 Camina diferente, pisa con STEPZ</p>
+  <p class="frase">🚀 Marca creada por un menor de edad emprendiendo</p>
+
+  <div class="producto">
+    <p><strong>Precio:</strong> $119 MXN por par</p>
+    <p>📦 <strong>Envíos a TODO México</strong> a partir de 5 pares</p>
+    <p>💥 Descuentos en paquetes (5 pares o más)</p>
+
+    <a class="whatsapp"
+       href="https://wa.me/527717544351?text=Hola%20quiero%20comprar%20calcetas%20STEPZ"
+       target="_blank">
+       💬 Comprar por WhatsApp
+    </a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 STEPZ | Hecho con ganas de salir adelante 💪</p>
+</footer>
+
+</body>
+</html>
